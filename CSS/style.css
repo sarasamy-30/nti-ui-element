@@ -1,0 +1,58 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(88deg, rgba(240, 234, 223, 1) 0%, rgba(240, 225, 216, 1) 15%, rgba(250, 247, 230, 1) 63%, rgba(252, 255, 235, 1) 100%);
+  color: #3f3f3f;
+}
+
+.btn {
+  border-radius: 12px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-bg {
+  background-color: #d7ceb5;
+  color: #2c2c2c;
+}
+
+.btn-bg:hover {
+  background-color: #c4b99e;
+  color: #484848;
+  transform: translateY(-2px);
+}
+
+.btn-outline-warning {
+  border: 2px solid #d7ceb5;
+  color: #8b7b5a;
+}
+
+.btn-outline-warning:hover {
+  background-color: #d7ceb5;
+  color: #2c2c2c;
+}
+
+
+input, select, textarea {
+  border-radius: 10px !important;
+  padding: 10px !important;
+  border: 1px solid #e3d7b5 !important;
+  transition: 0.3s ease;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: #c4b99e !important;
+  box-shadow: 0 0 6px rgba(212, 198, 164, 0.6) !important;
+  outline: none;
+}
+
+.form-label {
+  font-weight: 500;
+  color: #6e5b36;
+}
+
+.card {
+  border-radius: 20px;
+  background-color: #fffaf2;
+}
+
+

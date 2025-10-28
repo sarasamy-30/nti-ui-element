@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <title>galllery creation</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body >
+    <section class="container my-5  " style="height: 100px;">
+        <p class="text-uppercase fs-1 text-center text-warning-emphasis">ui elements</p>
+        <div class="row">
+            <div class="col-md-6 col-12  ">
+                <form>
+                    <div class="mb-3">
+                      <label for="fullname" class="form-label text-warning-emphasis">Full Name</label>
+                      <input type="text" class="form-control border border-warning-subtle opacity-75" >
+                    </div>
+                    <div class="mb-3">
+                      <label for="exampleInputPassword1" class="form-label text-warning-emphasis">Password</label>
+                      <input type="password" class="form-control border border-warning-subtle opacity-75" >
+                    </div>
+                    <div class="mb-3 form-check">
+                      <input type="checkbox" class="form-check-input border border-warning-subtle opacity-75" id="exampleCheck1">
+                      <label class="form-checklabel text-warning-emphasis " for="exampleCheck1">Check me out</label>
+                    </div>
+                    <div class="mb-3">
+                      <label for="formFile" class="form-label text-warning-emphasis">Upload your profile picture</label>
+                      <input class="form-control border border-warning-subtle opacity-75" type="file" id="formFile">
+                    </div>
+                    <div class="mb-3">
+                    <label for="country" class="form-label text-warning-emphasis">Country</label>
+                    <select class="form-select border border-warning-subtle opacity-75">
+                        <option selected>Choose...</option>
+                        <option value="Egypt">Egypt</option>
+                        <option value="UAE">UAE</option>
+                        <option value="Saudi">Saudi Arabia</option>
+                    </select>
+                    </div>
+                    <button type="submit" class="btn btn-bg btn-secondary border-0 my-2 p-2 px-5 rounded-3">Submit</button>
+
+                </form>
+
+            </div>
+            <div class="col-md-6 col-12  ">
+            <div class="d-flex justify-content-center gap-5 mt-4">
+            <button type="button" class="btn shadow-sm px-5 py-3 rounded-4 fw-semibold btn-outline-secondary">
+                Primary
+            </button>
+            <button type="button" class="btn  btn-bg shadow-sm px-5 py-3 rounded-4 fw-semibold" >
+                Secondary
+            </button>
+            </div>
+                <div class="col-12 mt-5">
+                <div class="card p-4 border-0 shadow-sm" style="background-color: #fff7e6;">
+                <h5 class="text-warning-emphasis">Preview Section</h5>
+                <p class="text-muted">Here you can preview the form output or button actions.</p>
+            </div>
+            </div>
+
+            <div class="card my-4 p-4 border-0 shadow-sm " style="background-color: #fff;">
+            <h4 class="mb-4 text-warning-emphasis fw-semibold">Filter by...</h4>
+
+            <div class="mb-4 ">
+            <label for="priceRange" class="form-label text-secondary small">How much do you want to pay?</label>
+            <div class="d-flex justify-content-between align-items-center">
+                <span class="fw-semibold text-warning-emphasis">Price</span>
+                <span class="text-muted small">Max. $<span id="priceValue">245</span></span>
+            </div>
+            <input type="range" class="form-range" min="0" max="500" value="245" id="priceRange" >
+            </div>
+
+            <div class="mb-4">
+            <label for="distanceRange" class="form-label text-secondary small">Where do you want to search?</label>
+            <div class="d-flex justify-content-between align-items-center">
+                <span class="fw-semibold text-warning-emphasis">Distance</span>
+                <span class="text-muted small">Max. <span id="distanceValue">54</span> Km</span>
+            </div>
+            <input type="range" class="form-range" min="0" max="100" value="54" id="distanceRange">
+            </div>
+
+    <button class="btn btn-bg border-0 w-100 py-2 rounded-3">Apply filters</button>
+  </div>
+
+            </div>
+        </div>
+
+   
+    </section>
+
+
+
+
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
